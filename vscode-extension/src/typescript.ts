@@ -170,8 +170,7 @@ export class TsService {
     this.root = root
     this.client = client
     this.services = new server.Server({
-      // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
-      typescriptNodeModule: tsc as any,
+      typescriptNodeModule: tsc,
       tmplGroup: new TmplGroupProxy(this),
       projectPath: '.',
       workingDirectory: root,
@@ -290,10 +289,7 @@ export class TsService {
         link.targetRange.start.character,
       )
       const end = new vscode.Position(link.targetRange.end.line, link.targetRange.end.character)
-      return {
-        uri: targetUri,
-        range: new vscode.Range(start, end),
-      }
+      return new vscode.Location(targetUri, new vscode.Range(start, end))
     })
   }
 

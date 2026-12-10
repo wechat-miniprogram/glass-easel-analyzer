@@ -2,3 +2,6 @@ packages:
   - 'vscode-extension'
   - 'ts-server-bundled'
   - 'backend-configuration/web'
+allowBuilds:
+  '@vscode/vsce-sign': true
+  keytar: true

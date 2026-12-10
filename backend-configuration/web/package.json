@@ -2,7 +2,8 @@
   "private": true,
   "devDependencies": {
     "@types/node": "~22.9.0",
-    "ts-node": "^10.9.2"
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
   },
   "scripts": {
     "init-dev": "git submodule update --init mdn",
