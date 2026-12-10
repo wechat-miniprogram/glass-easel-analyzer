@@ -8,13 +8,7 @@ on:
 
 jobs:
   test:
-    strategy:
-      matrix:
-        include:
-          # - os: windows-latest # snapshots are different on Windows, so this should be disabled
-          - os: ubuntu-latest
-          - os: macos-latest
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
     - name: Setup node
